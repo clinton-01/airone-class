@@ -60,6 +60,7 @@ const MENUS: Record<string, Menu> = {
 const NAV: { id: string; label: string; href: string; menu?: keyof typeof MENUS }[] = [
   { id: "fragrances", label: "Fragrances", href: FRAGRANCES, menu: "fragrances" },
   { id: "refills", label: "Refills", href: FRAGRANCES },
+  { id: "live-catalog", label: "Live catalog", href: "/#live-catalog" },
   { id: "system", label: "The System", href: "/#system", menu: "system" },
   { id: "subscription", label: "Subscription", href: "/#subscription" },
   { id: "about", label: "About", href: "/#about" },

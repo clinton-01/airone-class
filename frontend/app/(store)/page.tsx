@@ -6,6 +6,7 @@ import { Header } from "./_parts/header";
 import { Hero } from "./_parts/hero";
 import { FRAGRANCES } from "./_parts/links";
 import { ScentTile, SystemTile } from "./_parts/tiles";
+import { CatalogView } from "./live/catalog-view";
 
 function SectionHead({ title, line, href }: { title: string; line: string; href?: string }) {
   return (
@@ -45,6 +46,11 @@ export default function Home() {
               <ScentTile key={scentId(s)} scent={s} withButton />
             ))}
           </div>
+        </section>
+
+        <section id="live-catalog" className="lab-gutter mx-auto max-w-6xl scroll-mt-28 pb-16 md:pb-20">
+          <SectionHead title="Live catalog" line="What is available from the house today…" href="/live" />
+          <CatalogView />
         </section>
 
         <section id="system" className="lab-gutter mx-auto max-w-6xl scroll-mt-28 pb-16 md:pb-20">
